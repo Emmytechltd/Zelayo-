@@ -16,7 +16,7 @@ const services = [
   },
   {
     icon: Home,
-    title: "Smart Homes",
+    title: "Smart Home Automation",
     description: "Automate your living space with cutting-edge smart devices."
   },
   {

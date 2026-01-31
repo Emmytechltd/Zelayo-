@@ -17,7 +17,7 @@ const services = [
   },
   {
     icon: Home,
-    title: "Smart Home Devices",
+    title: "Smart Home Automation",
     description: "Experience the convenience of a connected home. Control lighting, temperature, and security from your smartphone or voice assistant.",
     features: ["Smart Lighting", "Voice Control", "Automated Locks", "Energy Management"]
   },
