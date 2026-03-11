@@ -17,7 +17,7 @@ export function WhyChooseUs() {
         <div className="flex flex-col md:flex-row items-center gap-12">
             {/* Left side text */}
             <div className="md:w-1/2">
-                <h2 className="text-3xl md:text-4xl font-bold mb-6">Why Choose Zelayo Technologies?</h2>
+                <h2 className="text-3xl md:text-4xl font-bold mb-6">Why Choose Zelayo Beacon System?</h2>
                 <p className="text-muted-foreground mb-8">
                     We are committed to delivering excellence in every project. Our team of professionals ensures that your security and energy needs are met with the highest standards of quality and efficiency.
                 </p>

@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Zelayo Technologies Ltd - ICT & Security Solutions",
-  description: "Zelayo Technologies offers CCTV, Solar, Smart Home, and ICT solutions in Lagos.",
+  title: "Zelayo Beacon System Ltd - ICT & Security Solutions",
+  description: "Zelayo Beacon System offers CCTV, Solar, Smart Home, and ICT solutions in Lagos.",
 };
 
 export default function RootLayout({

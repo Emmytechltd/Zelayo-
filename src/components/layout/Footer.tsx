@@ -56,7 +56,7 @@ export function Footer() {
         </div>
         
         <div className="border-t border-slate-800 pt-8 text-center text-sm text-slate-500">
-          <p>&copy; {currentYear} Zelayo Technologies Ltd. All rights reserved.</p>
+          <p>&copy; {currentYear} Zelayo Beacon System Ltd. All rights reserved.</p>
         </div>
       </div>
     </footer>

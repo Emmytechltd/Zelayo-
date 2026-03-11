@@ -12,7 +12,7 @@ export default function AboutPage() {
             <div className="mb-16">
                 <h2 className="text-3xl font-bold mb-6 text-primary">Who We Are</h2>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                    Zelayo Technologies Ltd is a premier ICT and engineering solutions provider based in Lagos, Nigeria. 
+                    Zelayo Beacon System is a premier ICT and engineering solutions provider based in Lagos, Nigeria. 
                     We specialize in delivering cutting-edge technology services that range from advanced surveillance systems 
                     to renewable energy solutions. Our mission is to bridge the gap between complex technology and everyday 
                     usability, ensuring our clients enjoy security, efficiency, and comfort.
